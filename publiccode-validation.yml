@@ -1,6 +1,6 @@
 publiccode-parser:
   image:
     # renovate: datasource=docker depName=publiccodeyml/libpubliccode
-    name: publiccodeyml/libpubliccode:v5.5.1
+    name: publiccodeyml/libpubliccode:v5.6.0
     entrypoint: [""]
   script: publiccode-parser publiccode.yml
